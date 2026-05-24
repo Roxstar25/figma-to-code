@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Figma to Code — Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <span class="eyebrow">Case Study</span>
+      <h1>Figma Design → Production Code</h1>
+      <p>Pixel-perfect conversion from Figma to HTML, CSS, and JavaScript.</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Side by Side Comparison -->
+    <section class="comparison">
+      <div class="comparison__item">
+        <span class="comparison__label">Figma Design</span>
+        <div class="comparison__frame comparison__frame--figma">
+          <!-- Figma mockup recreated with CSS -->
+          <div class="figma-mockup">
+            <div class="figma-mockup__header">
+              <h3>Analytics Dashboard</h3>
+              <span>Last 30 days ▾</span>
+            </div>
+            <div class="figma-mockup__stats">
+              <div class="figma-stat">
+                <span class="figma-stat__label">Revenue</span>
+                <span class="figma-stat__value">$48,290</span>
+                <span class="figma-stat__change figma-stat__change--up">+12.5%</span>
+              </div>
+              <div class="figma-stat">
+                <span class="figma-stat__label">Active Users</span>
+                <span class="figma-stat__value">2,845</span>
+                <span class="figma-stat__change figma-stat__change--up">+8.2%</span>
+              </div>
+              <div class="figma-stat">
+                <span class="figma-stat__label">Conversion</span>
+                <span class="figma-stat__value">3.24%</span>
+                <span class="figma-stat__change figma-stat__change--down">-2.1%</span>
+              </div>
+            </div>
+            <div class="figma-mockup__chart">
+              <div class="figma-chart__bars">
+                <div style="height: 40%"></div>
+                <div style="height: 65%"></div>
+                <div style="height: 45%"></div>
+                <div style="height: 80%"></div>
+                <div style="height: 55%"></div>
+                <div style="height: 90%"></div>
+                <div style="height: 70%"></div>
+              </div>
+              <div class="figma-chart__labels">
+                <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="comparison__divider">→</div>
+
+      <div class="comparison__item">
+        <span class="comparison__label comparison__label--code">My Code</span>
+        <div class="comparison__frame comparison__frame--code">
+          <!-- Live coded version -->
+          <div class="dashboard-card">
+            <div class="dashboard-card__header">
+              <h3>Analytics Dashboard</h3>
+              <button class="date-picker">
+                Last 30 days
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <div class="dashboard-card__stats">
+              <div class="stat">
+                <span class="stat__label">Revenue</span>
+                <span class="stat__value">$48,290</span>
+                <span class="stat__change stat__change--up">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 10.5V3.5M7 3.5L3.5 7M7 3.5L10.5 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  +12.5%
+                </span>
+              </div>
+              <div class="stat">
+                <span class="stat__label">Active Users</span>
+                <span class="stat__value">2,845</span>
+                <span class="stat__change stat__change--up">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 10.5V3.5M7 3.5L3.5 7M7 3.5L10.5 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  +8.2%
+                </span>
+              </div>
+              <div class="stat">
+                <span class="stat__label">Conversion</span>
+                <span class="stat__value">3.24%</span>
+                <span class="stat__change stat__change--down">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 3.5V10.5M7 10.5L3.5 7M7 10.5L10.5 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  -2.1%
+                </span>
+              </div>
+            </div>
+            <div class="dashboard-card__chart">
+              <div class="chart__bars">
+                <div class="chart__bar" style="height: 40%"><div class="chart__tooltip">$12k</div></div>
+                <div class="chart__bar" style="height: 65%"><div class="chart__tooltip">$19k</div></div>
+                <div class="chart__bar" style="height: 45%"><div class="chart__tooltip">$14k</div></div>
+                <div class="chart__bar" style="height: 80%"><div class="chart__tooltip">$24k</div></div>
+                <div class="chart__bar" style="height: 55%"><div class="chart__tooltip">$16k</div></div>
+                <div class="chart__bar" style="height: 90%"><div class="chart__tooltip">$27k</div></div>
+                <div class="chart__bar" style="height: 70%"><div class="chart__tooltip">$21k</div></div>
+              </div>
+              <div class="chart__labels">
+                <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Decisions -->
+    <section class="decisions">
+      <h2>Technical Decisions</h2>
+      <div class="decisions__grid">
+        <article class="decision">
+          <span class="decision__num">01</span>
+          <h3>CSS Grid for Stats Layout</h3>
+          <p>Used <code>grid-template-columns: repeat(3, 1fr)</code> instead of Flexbox to ensure equal-width stat cards regardless of content length. This matches the Figma's rigid 3-column structure exactly.</p>
+        </article>
+        <article class="decision">
+          <span class="decision__num">02</span>
+          <h3>Custom Properties for Consistency</h3>
+          <p>Defined spacing, colors, and radii as CSS variables to mirror Figma's design tokens. Changing the primary color or border radius updates the entire component in one line.</p>
+        </article>
+        <article class="decision">
+          <span class="decision__num">03</span>
+          <h3>SVG Icons Inline</h3>
+          <p>Embedded all icons as inline SVG instead of using an icon font. This gives precise stroke control, instant rendering (no font download), and matches Figma's exact icon weights.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Built by Roxstar25 · <a href="https://roxstar25.github.io/saasto-landing/">Saasto Landing</a> · <a href="https://roxstar25.github.io/component-library/">Component Library</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
